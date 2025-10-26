@@ -25,4 +25,4 @@ java -cp imagen/target/classes es.etg.dam.imagen.AppConversor monalisa.jpg monal
 
 ## Comando Git
 
-https://github.com/anasoulgha/imagen
+https://github.com/anasoulgha/imagenes
